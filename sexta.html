@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SEXTA-AI 公開技術資料｜QUATTRO</title><meta name="description" content="SEXTA-AI（HUMAN GATE × HYPER AI ORCHESTRATION）の設計思想、QUATTROでの技術実証、将来構想をまとめた公開スライド資料">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/sexta.css">
+<meta name="theme-color" content="#08090B"></head><body class="article-page sexta-page">
+<a class="skip-link" href="#main">本文へ移動</a><header class="site-header"><div class="shell header-inner"><a class="brand" href="index.html" aria-label="QUATTRO トップ"><span>QUATTRO</span><small>TECHNOLOGY &amp; HUMAN GATE</small></a><nav class="desktop-nav" aria-label="メインナビゲーション"><a href="index.html">トップ</a>
+<a href="why.html">なぜ作ったか</a>
+<a href="how.html">仕組み</a>
+<a href="case-dss.html">実例：DSS教材</a>
+<a href="safety.html">安全とHuman Gate</a>
+<a href="history.html">開発の記録</a>
+<a href="roadmap.html">これから</a></nav><details class="mobile-menu"><summary>メニュー<span aria-hidden="true">＋</span></summary><nav aria-label="モバイルナビゲーション"><a href="index.html">トップ</a>
+<a href="why.html">なぜ作ったか</a>
+<a href="how.html">仕組み</a>
+<a href="case-dss.html">実例：DSS教材</a>
+<a href="safety.html">安全とHuman Gate</a>
+<a href="history.html">開発の記録</a>
+<a href="roadmap.html">これから</a></nav></details></div></header>
+<main id="main"><section class="page-hero shell sexta-hero"><div><p class="eyebrow">SUPPLEMENT / TECHNOLOGY OVERVIEW</p><h1>SEXTA-AI 公開技術資料</h1><p>HUMAN GATE × HYPER AI ORCHESTRATION — 複数のAIが協働し、人間が判断する次世代AI基盤の構想。</p></div><img class="sexta-hero-logo" src="assets/sexta-human-gate.png" width="338" height="299" alt="SEXTA Human Gate — HYPER AI ORCHESTRATIONのロゴ"></section>
+<section class="deck-section" aria-labelledby="deck-heading"><div class="shell"><h2 id="deck-heading" class="eyebrow">SLIDES / 全15枚</h2>
+<div class="deck" data-deck>
+<div class="deck-stage"><img data-deck-image src="assets/sexta/slide-01.png" width="1920" height="1080" alt="スライド1：SEXTA-AI｜HUMAN GATE × HYPER AI ORCHESTRATION。表紙。複数のAIが協働し、人間が判断する次世代AI基盤の構想。Dual-AI・DELTA・QUATTROは実証、SEXTAは構想">
+<button type="button" class="deck-arrow prev" data-deck-prev aria-label="前のスライドへ">←</button><button type="button" class="deck-arrow next" data-deck-next aria-label="次のスライドへ">→</button></div>
+<div class="deck-bar"><div class="deck-nav"><button type="button" class="deck-btn" data-deck-prev>← 前へ</button><span class="deck-count" data-deck-count aria-live="polite">1 / 15</span><button type="button" class="deck-btn" data-deck-next>次へ →</button></div>
+<div class="deck-tools"><button type="button" class="deck-btn" data-deck-fullscreen aria-pressed="false">全画面表示</button><a class="deck-btn deck-pdf" href="assets/sexta/SEXTA-AI_Public_Technology_Overview_20261206.pdf" target="_blank" rel="noopener">PDFで見る</a><a class="deck-btn primary deck-pdf" href="assets/sexta/SEXTA-AI_Public_Technology_Overview_20261206.pdf" download>PDFをダウンロード</a></div></div>
+<p class="deck-title" data-deck-title>1．SEXTA-AI｜HUMAN GATE × HYPER AI ORCHESTRATION</p>
+<ol class="deck-thumbs" aria-label="スライド一覧（サムネイル）">
+<li><button type="button" class="deck-thumb" data-deck-thumb data-src="assets/sexta/slide-01.png" data-title="SEXTA-AI｜HUMAN GATE × HYPER AI ORCHESTRATION" data-alt="スライド1：SEXTA-AI｜HUMAN GATE × HYPER AI ORCHESTRATION。表紙。複数のAIが協働し、人間が判断する次世代AI基盤の構想。Dual-AI・DELTA・QUATTROは実証、SEXTAは構想" aria-label="スライド1：SEXTA-AI｜HUMAN GATE × HYPER AI ORCHESTRATION"><img src="assets/sexta/thumb-01.png" width="320" height="180" alt="" loading="lazy"><span aria-hidden="true">01</span></button></li>
+<li><button type="button" class="deck-thumb" data-deck-thumb data-src="assets/sexta/slide-02.png" data-title="SEXTAとは何か" data-alt="スライド2：SEXTAとは何か。Multi-AI・Orchestration・Human Gateの3要素。QUATTROで実証した範囲とSEXTAの構想を上下に分けて表示" aria-label="スライド2：SEXTAとは何か"><img src="assets/sexta/thumb-02.png" width="320" height="180" alt="" loading="lazy"><span aria-hidden="true">02</span></button></li>
+<li><button type="button" class="deck-thumb" data-deck-thumb data-src="assets/sexta/slide-03.png" data-title="Dual-AIからSEXTAへの進化" data-alt="スライド3：Dual-AIからSEXTAへの進化。2・3・4提供元の構成は実証、最大6提供元は構想であることを示す4枚のカード" aria-label="スライド3：Dual-AIからSEXTAへの進化"><img src="assets/sexta/thumb-03.png" width="320" height="180" alt="" loading="lazy"><span aria-hidden="true">03</span></button></li>
+<li><button type="button" class="deck-thumb" data-deck-thumb data-src="assets/sexta/slide-04.png" data-title="QUATTROの技術実証" data-alt="スライド4：QUATTROの技術実証。4提供元、3系統の独立レビュー、DSSを参照した確認問題10問。2026年12月5〜6日の実証の流れ" aria-label="スライド4：QUATTROの技術実証"><img src="assets/sexta/thumb-04.png" width="320" height="180" alt="" loading="lazy"><span aria-hidden="true">04</span></button></li>
+<li><button type="button" class="deck-thumb" data-deck-thumb data-src="assets/sexta/slide-05.png" data-title="Human Gateの仕組み" data-alt="スライド5：Human Gateの仕組み。生成・実装、独立レビュー、指摘と根拠の集約、人間による採否判断、成果物の流れ。AIの多数決では採用しない" aria-label="スライド5：Human Gateの仕組み"><img src="assets/sexta/thumb-05.png" width="320" height="180" alt="" loading="lazy"><span aria-hidden="true">05</span></button></li>
+<li><button type="button" class="deck-thumb" data-deck-thumb data-src="assets/sexta/slide-06.png" data-title="実装事例：Classroom DX" data-alt="スライド6：実装事例：Classroom DX。採用した10問を学習アプリの開発版へ組み込んだ事例。受講者画面と講師画面の機能説明図" aria-label="スライド6：実装事例：Classroom DX"><img src="assets/sexta/thumb-06.png" width="320" height="180" alt="" loading="lazy"><span aria-hidden="true">06</span></button></li>
+<li><button type="button" class="deck-thumb" data-deck-thumb data-src="assets/sexta/slide-07.png" data-title="なぜ最大6提供元なのか" data-alt="スライド7：なぜ最大6提供元なのか。4提供元の実証と、追加候補のMistral AI・xAI。目的はレビュー数の増加ではなく専門分業と担当選択" aria-label="スライド7：なぜ最大6提供元なのか"><img src="assets/sexta/thumb-07.png" width="320" height="180" alt="" loading="lazy"><span aria-hidden="true">07</span></button></li>
+<li><button type="button" class="deck-thumb" data-deck-thumb data-src="assets/sexta/slide-08.png" data-title="SEXTA-AI Coreの共通機能" data-alt="スライド8：SEXTA-AI Coreの共通機能。タスク分解、並列処理、実行状態管理、外部ツール連携、独立QA・証跡、権限・費用管理の6機能" aria-label="スライド8：SEXTA-AI Coreの共通機能"><img src="assets/sexta/thumb-08.png" width="320" height="180" alt="" loading="lazy"><span aria-hidden="true">08</span></button></li>
+<li><button type="button" class="deck-thumb" data-deck-thumb data-src="assets/sexta/slide-09.png" data-title="業務遂行型AIオーケストレーション" data-alt="スライド9：業務遂行型AIオーケストレーション。業務データの入力から分析・報告・提案、整合性確認、独立QA、Human Gateまでの活用例" aria-label="スライド9：業務遂行型AIオーケストレーション"><img src="assets/sexta/thumb-09.png" width="320" height="180" alt="" loading="lazy"><span aria-hidden="true">09</span></button></li>
+<li><button type="button" class="deck-thumb" data-deck-thumb data-src="assets/sexta/slide-10.png" data-title="SEXTAの3層アーキテクチャ" data-alt="スライド10：SEXTAの3層アーキテクチャ。製品層、業界特化層、共通基盤層の3層。QUATTROの実証資産を継承する設計" aria-label="スライド10：SEXTAの3層アーキテクチャ"><img src="assets/sexta/thumb-10.png" width="320" height="180" alt="" loading="lazy"><span aria-hidden="true">10</span></button></li>
+<li><button type="button" class="deck-thumb" data-deck-thumb data-src="assets/sexta/slide-11.png" data-title="段階的な事業化ロードマップ" data-alt="スライド11：段階的な事業化ロードマップ。完成ソフトウェアの販売、業界特化型プラットフォーム、汎用PaaSの3段階と6つのフェーズ" aria-label="スライド11：段階的な事業化ロードマップ"><img src="assets/sexta/thumb-11.png" width="320" height="180" alt="" loading="lazy"><span aria-hidden="true">11</span></button></li>
+<li><button type="button" class="deck-thumb" data-deck-thumb data-src="assets/sexta/slide-12.png" data-title="教育から企業実務への展開" data-alt="スライド12：教育から企業実務への展開。教育と企業実務の応用範囲。実証済み・開発改善中・構想を項目ごとに区分" aria-label="スライド12：教育から企業実務への展開"><img src="assets/sexta/thumb-12.png" width="320" height="180" alt="" loading="lazy"><span aria-hidden="true">12</span></button></li>
+<li><button type="button" class="deck-thumb" data-deck-thumb data-src="assets/sexta/slide-13.png" data-title="継続的な技術開発と品質管理" data-alt="スライド13：継続的な技術開発と品質管理。外部AIの変化への対応、実モデルの識別、代替経路、Human Gate記録の改善" aria-label="スライド13：継続的な技術開発と品質管理"><img src="assets/sexta/thumb-13.png" width="320" height="180" alt="" loading="lazy"><span aria-hidden="true">13</span></button></li>
+<li><button type="button" class="deck-thumb" data-deck-thumb data-src="assets/sexta/slide-14.png" data-title="現在地と今後の構想" data-alt="スライド14：現在地と今後の構想。実証済み、開発・改善中、将来構想の3区分で整理した現在地" aria-label="スライド14：現在地と今後の構想"><img src="assets/sexta/thumb-14.png" width="320" height="180" alt="" loading="lazy"><span aria-hidden="true">14</span></button></li>
+<li><button type="button" class="deck-thumb" data-deck-thumb data-src="assets/sexta/slide-15.png" data-title="公開技術記録・関連情報" data-alt="スライド15：公開技術記録・関連情報。公開技術記録と関連ページへのリンク一覧" aria-label="スライド15：公開技術記録・関連情報"><img src="assets/sexta/thumb-15.png" width="320" height="180" alt="" loading="lazy"><span aria-hidden="true">15</span></button></li>
+</ol>
+<p class="deck-help">キーボード操作：← → で前後、Home / End で最初・最後、F で全画面、Esc で全画面を終了。スマートフォンでは左右のスワイプでも移動できます。</p>
+<noscript><p class="deck-help">JavaScriptが無効の場合は、<a href="assets/sexta/SEXTA-AI_Public_Technology_Overview_20261206.pdf">PDF</a>または以下の画像リンクからご覧ください。</p><ol class="deck-help">
+<li><a href="assets/sexta/slide-01.png">スライド1：SEXTA-AI｜HUMAN GATE × HYPER AI ORCHESTRATION</a></li>
+<li><a href="assets/sexta/slide-02.png">スライド2：SEXTAとは何か</a></li>
+<li><a href="assets/sexta/slide-03.png">スライド3：Dual-AIからSEXTAへの進化</a></li>
+<li><a href="assets/sexta/slide-04.png">スライド4：QUATTROの技術実証</a></li>
+<li><a href="assets/sexta/slide-05.png">スライド5：Human Gateの仕組み</a></li>
+<li><a href="assets/sexta/slide-06.png">スライド6：実装事例：Classroom DX</a></li>
+<li><a href="assets/sexta/slide-07.png">スライド7：なぜ最大6提供元なのか</a></li>
+<li><a href="assets/sexta/slide-08.png">スライド8：SEXTA-AI Coreの共通機能</a></li>
+<li><a href="assets/sexta/slide-09.png">スライド9：業務遂行型AIオーケストレーション</a></li>
+<li><a href="assets/sexta/slide-10.png">スライド10：SEXTAの3層アーキテクチャ</a></li>
+<li><a href="assets/sexta/slide-11.png">スライド11：段階的な事業化ロードマップ</a></li>
+<li><a href="assets/sexta/slide-12.png">スライド12：教育から企業実務への展開</a></li>
+<li><a href="assets/sexta/slide-13.png">スライド13：継続的な技術開発と品質管理</a></li>
+<li><a href="assets/sexta/slide-14.png">スライド14：現在地と今後の構想</a></li>
+<li><a href="assets/sexta/slide-15.png">スライド15：公開技術記録・関連情報</a></li>
+</ol></noscript>
+</div></div></section>
+<div class="records" id="evidence"><div class="shell article-layout"><aside class="toc"><p class="eyebrow">ON THIS PAGE</p><nav aria-label="このページの目次"><a href="#section-1">この資料について</a><a href="#section-2">実証と構想の区分</a><a href="#section-3">スライド一覧</a><a href="#section-4">PDF・関連ページ</a></nav><div class="toc-foot">SEXTA<br><span>TECHNOLOGY OVERVIEW</span></div></aside><article class="prose" aria-label="SEXTA-AI 公開技術資料の説明"><div class="article-intro"><p><a href="index.html">← トップ</a></p>
+<p><strong>QUATTROで実証したことを土台に、次の構想である SEXTA-AI の設計思想と将来像をまとめたスライド資料です。</strong> このページは技術記録の補足資料で、スライドには実証済みの内容と、まだ実装していない構想の両方が含まれます。</p>
+<p>開発・構想：和田 優／こむぎパソコン教室　資料の時点：2026年12月6日</p>
+</div><section class="content-section" id="section-1"><h2>この資料について</h2>
+<p>SEXTA-AI は、複数のAIが専門性を生かして協働し、人間が最終的な判断を行う、AIオーケストレーション基盤の構想です。こむぎパソコン教室での実践を出発点に、教材、学習支援アプリ、業務改善ソフトウェアの開発を通じて、教育と企業実務へ応用範囲を広げることを目指しています。</p>
+<p>資料では、Dual-AIからSEXTAへの技術の変遷、QUATTROの技術実証、Human Gate、最大6提供元への拡張構想、専門分業と並列処理、SEXTA-AI Core、3層アーキテクチャ、段階的な事業化、教育・企業実務への応用を扱っています。</p>
+</section><section class="content-section" id="section-2"><h2>実証と構想の区分</h2>
+<p>各スライドには区分のラベルを付けています。このサイトのほかのページと同じ考え方です。</p>
+<div class="data-table"><table class="cols-2">
+<thead>
+<tr>
+<th scope="col">区分</th>
+<th scope="col">この資料での範囲</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="区分"><div class="cell-content"><span class="status status-proven">実証済み</span></div></td>
+<td data-label="範囲"><div class="cell-content">4提供元による生成1系統＋独立レビュー3系統、DSSを参照した確認問題10問の採用、教室アプリ（開発版）への組み込み（2026年12月5〜6日）</div></td></tr>
+<tr><td data-label="区分"><div class="cell-content"><span class="status status-development">開発・改善中</span></div></td>
+<td data-label="範囲"><div class="cell-content">人の操作負担の削減、レビュー・承認記録の改善、教室アプリの機能改善</div></td></tr>
+<tr><td data-label="区分"><div class="cell-content"><span class="status status-concept">構想</span></div></td>
+<td data-label="範囲"><div class="cell-content">最大6提供元への拡張、専門分業・並列処理、SEXTA-AI Core、3層アーキテクチャ、完成製品の外部提供、業界特化型プラットフォーム、汎用PaaS</div></td></tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>構想の内容は実装済みの機能ではありません。追加候補の提供元（Mistral AI、xAI）の接続・採用は未確定で、各AI提供元との提携・公認を示すものでもありません。学習効果、収益性、性能の比較、販売実績を示すデータはありません。</p>
+</blockquote>
+</section><section class="content-section" id="section-3"><h2>スライド一覧</h2>
+<p>項目を選ぶと、上のビューアがそのスライドに切り替わります。</p>
+<ol class="slide-index">
+<li><a href="#slide-1"><b>01</b><span>SEXTA-AI｜HUMAN GATE × HYPER AI ORCHESTRATION</span></a></li>
+<li><a href="#slide-2"><b>02</b><span>SEXTAとは何か</span></a></li>
+<li><a href="#slide-3"><b>03</b><span>Dual-AIからSEXTAへの進化</span></a></li>
+<li><a href="#slide-4"><b>04</b><span>QUATTROの技術実証</span></a></li>
+<li><a href="#slide-5"><b>05</b><span>Human Gateの仕組み</span></a></li>
+<li><a href="#slide-6"><b>06</b><span>実装事例：Classroom DX</span></a></li>
+<li><a href="#slide-7"><b>07</b><span>なぜ最大6提供元なのか</span></a></li>
+<li><a href="#slide-8"><b>08</b><span>SEXTA-AI Coreの共通機能</span></a></li>
+<li><a href="#slide-9"><b>09</b><span>業務遂行型AIオーケストレーション</span></a></li>
+<li><a href="#slide-10"><b>10</b><span>SEXTAの3層アーキテクチャ</span></a></li>
+<li><a href="#slide-11"><b>11</b><span>段階的な事業化ロードマップ</span></a></li>
+<li><a href="#slide-12"><b>12</b><span>教育から企業実務への展開</span></a></li>
+<li><a href="#slide-13"><b>13</b><span>継続的な技術開発と品質管理</span></a></li>
+<li><a href="#slide-14"><b>14</b><span>現在地と今後の構想</span></a></li>
+<li><a href="#slide-15"><b>15</b><span>公開技術記録・関連情報</span></a></li>
+</ol>
+</section><section class="content-section" id="section-4"><h2>PDF・関連ページ</h2>
+<div class="download-row"><a class="button primary" href="assets/sexta/SEXTA-AI_Public_Technology_Overview_20261206.pdf" download>PDFをダウンロード <span aria-hidden="true">↓</span></a><a class="button secondary" href="assets/sexta/SEXTA-AI_Public_Technology_Overview_20261206.pdf" target="_blank" rel="noopener">PDFをブラウザで開く <span aria-hidden="true">↗</span></a></div>
+<div class="data-table"><table class="cols-2">
+<thead>
+<tr>
+<th scope="col">ページ</th>
+<th scope="col">役割</th>
+</tr>
+</thead>
+<tbody>
+<tr><td data-label="ページ"><div class="cell-content"><a href="how.html">仕組み</a></div></td>
+<td data-label="役割"><div class="cell-content">QUATTROの生成・独立レビュー・人の判断のつなぎ方</div></td></tr>
+<tr><td data-label="ページ"><div class="cell-content"><a href="case-dss.html">実例：DSS教材</a></div></td>
+<td data-label="役割"><div class="cell-content">10問の確認クイズができるまでの記録</div></td></tr>
+<tr><td data-label="ページ"><div class="cell-content"><a href="roadmap.html">これから</a></div></td>
+<td data-label="役割"><div class="cell-content">開発中の改善と、構想段階の話</div></td></tr>
+<tr><td data-label="ページ"><div class="cell-content"><a href="https://komugi-pc-school.tank.jp/sexta-for-education/" target="_blank" rel="noopener">SEXTA for Education</a></div></td>
+<td data-label="役割"><div class="cell-content">教育での用途と、サービス化の構想</div></td></tr>
+<tr><td data-label="ページ"><div class="cell-content"><a href="https://www.ipa.go.jp/jinzai/skill-standard/dss/download.html" target="_blank" rel="noopener">デジタルスキル標準（IPA）</a></div></td>
+<td data-label="役割"><div class="cell-content">教材生成で参照した公開資料</div></td></tr>
+</tbody>
+</table></div>
+<p class="chapter-next"><a href="index.html">トップへ戻る</a></p></section></article></div></div></main>
+<footer class="site-footer"><div class="shell footer-main"><div><a class="footer-brand" href="index.html">QUATTRO</a><p>技術を確かめ、判断を人に残す。</p><small>こむぎパソコン教室発の技術実証・開発記録</small></div><nav aria-label="関連サイト"><span class="eyebrow">RELATED SITES</span><a href="https://portfolio.wadasuguru.jp/" target="_blank" rel="noopener">和田 優 ポートフォリオ <span aria-hidden="true">↗</span></a><a href="https://komugi-pc-school.tank.jp/sexta-for-education/" target="_blank" rel="noopener">SEXTA for Education <span aria-hidden="true">↗</span></a><a href="https://komugi-pc-school.tank.jp/" target="_blank" rel="noopener">こむぎパソコン教室 <span aria-hidden="true">↗</span></a></nav></div><div class="shell footer-bottom"><span>こむぎパソコン教室（岩手県北上市）</span><span>最終更新 2026年12月6日</span><a href="#main">ページの先頭へ ↑</a></div></footer>
+<script src="assets/sexta-viewer.js" defer></script>
+</body></html>
