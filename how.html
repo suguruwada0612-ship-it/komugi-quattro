@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>仕組み｜QUATTRO</title><meta name="description" content="複数AIの独立レビューと人の判断で教材をつくる — こむぎパソコン教室の技術実証と開発記録">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><a class="brand" href="index.html">QUATTRO</a><nav><a href="index.html">トップ</a><a href="why.html">なぜ作ったか</a><a href="how.html" aria-current="page">仕組み</a><a href="case-dss.html">実例：DSS教材</a><a href="safety.html">安全とHuman Gate</a><a href="history.html">開発の記録</a><a href="roadmap.html">これから</a></nav></header>
+<main><h1>仕組み</h1>
+<p><a href="index.html">← トップ</a></p>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>実証済み</td>
+<td>生成1系統＋独立レビュー3系統、提供元の確認、形式の検査、人の判断（2026年12月5〜6日）</td>
+</tr>
+<tr>
+<td>開発中</td>
+<td>人の操作回数を減らす（登録・結果確認の自動化）</td>
+</tr>
+<tr>
+<td>構想</td>
+<td>6提供元、API連携、クラウドでの分散実行</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="QUATTROの流れ" src="assets/quattro-flow.svg" /></p>
+<h2>4つの役割</h2>
+<table>
+<thead>
+<tr>
+<th>役割</th>
+<th>担当（2026年12月時点）</th>
+<th>すること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>生成</td>
+<td>OpenAI Codex</td>
+<td>出典をもとに教材やコードの候補を作る</td>
+</tr>
+<tr>
+<td>独立レビュー</td>
+<td>Anthropic Claude</td>
+<td>候補を読み、決められた観点で指摘する</td>
+</tr>
+<tr>
+<td>独立レビュー</td>
+<td>Google Gemini</td>
+<td>同上（他のレビューの結果は見ない）</td>
+</tr>
+<tr>
+<td>独立レビュー</td>
+<td>Microsoft（GitHub Copilot 経由の MAI モデル）</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>判断（Human Gate）</td>
+<td>講師（人）</td>
+<td>指摘を読み、採用・修正・不採用を決める</td>
+</tr>
+</tbody>
+</table>
+<p>3社のレビューは同じ候補に対して<strong>互いの結果を見ずに</strong>行います。同時に並べて比べることが目的ではなく、別々の目で一度ずつ見ることが目的です。</p>
+<h2>「1票」と数える条件</h2>
+<p>レビュー結果が返ってきても、すぐに独立した1票にはしません。次の段階を分けて扱っています。</p>
+<table>
+<thead>
+<tr>
+<th>段階</th>
+<th>意味</th>
+<th>これだけでは言えないこと</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>① 応答の保存</td>
+<td>AIから返事が届き、記録された</td>
+<td>内容が正しいこと</td>
+</tr>
+<tr>
+<td>② 形式の適合</td>
+<td>決められた形式（JSON）で、必要な項目がそろっている</td>
+<td>指摘が的確であること</td>
+</tr>
+<tr>
+<td>③ 提供元の確認</td>
+<td>記録された実モデル名が、指定した提供元・モデルと一致した</td>
+<td>他社と違う意見であること</td>
+</tr>
+<tr>
+<td>④ レビュー内容</td>
+<td>どの問題・観点に、どの程度の指摘があったか</td>
+<td>採用してよいこと</td>
+</tr>
+<tr>
+<td>⑤ 人の受け入れ</td>
+<td>講師が指摘を読み、採否を決めた</td>
+<td>―</td>
+</tr>
+</tbody>
+</table>
+<p>③で一致しなかった結果や、同じ提供元の結果は「参考」として残し、独立票には数えません。</p>
+<h2>安全のための分離</h2>
+<ul>
+<li><strong>実行する係と承認する係を別のアカウントに分けています。</strong> 承認されたレビュー以外は動きません。</li>
+<li><strong>レビュー担当のAIは読み取り専用です。</strong> Copilot については、起動時にファイル編集などの道具がすべて無効になっていること、実行後にコードの変更が0件であることを毎回確かめ、満たさない結果は採用しません。</li>
+<li><strong>自動修正は最小限です。</strong> AIの返事の形式が崩れていた場合、講師が認めた2種類の機械的な補正（見えない書式文字の除去、文字列内の改行の置換）以外は直さず、不採用にします。</li>
+</ul>
+<h2>まだ手作業が多いこと</h2>
+<p>手作業の量は、次の3つを分けて扱っています。</p>
+<table>
+<thead>
+<tr>
+<th>指標</th>
+<th>値</th>
+<th>根拠</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>人の操作回数</td>
+<td>1回のレビューで8〜10回</td>
+<td>現在の運用手順の手数を数えた値（実測ではない）</td>
+</tr>
+<tr>
+<td>承認から結果までの経過時間</td>
+<td>約14〜19分</td>
+<td>2026年12月5日・6日の2回のレビューで、画面に記録された時刻から算出</td>
+</tr>
+<tr>
+<td>人の実操作時間</td>
+<td><strong>未計測</strong></td>
+<td>経過時間の大半は待ち時間で、人が操作している時間は測っていない</td>
+</tr>
+<tr>
+<td>Human Gate は「人が品質と実施可否を判断する場所」であって、「人がシステム操作を代行する場所」ではありません。この差を埋めるのが次の課題です（<a href="roadmap.html">これから</a>）。</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><a href="case-dss.html">次：実例：DSS教材 →</a></p></main><footer>こむぎパソコン教室（岩手県北上市）｜最終更新 2026年12月6日</footer></body></html>

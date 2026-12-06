@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QUATTRO｜QUATTRO</title><meta name="description" content="複数AIの独立レビューと人の判断で教材をつくる — こむぎパソコン教室の技術実証と開発記録">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><a class="brand" href="index.html">QUATTRO</a><nav><a href="index.html" aria-current="page">トップ</a><a href="why.html">なぜ作ったか</a><a href="how.html">仕組み</a><a href="case-dss.html">実例：DSS教材</a><a href="safety.html">安全とHuman Gate</a><a href="history.html">開発の記録</a><a href="roadmap.html">これから</a></nav></header>
+<main><h1>QUATTRO</h1>
+<p><strong>複数社のAIが独立してレビューし、最後は講師が判断する。</strong> 地方の小さなパソコン教室で、教材づくりと教室アプリ開発のために組み立てている仕組みの、技術的な根拠と開発の記録です。</p>
+<p>運営：こむぎパソコン教室（岩手県北上市）　最終更新：2026年12月6日</p>
+<h2>いま実証できていること</h2>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>内容</th>
+<th>時点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>実証済み</td>
+<td><strong>生成担当1系統＋独立レビュー3系統</strong>。生成は OpenAI（Codex）、レビューは Anthropic（Claude）・Google（Gemini）・Microsoft（GitHub Copilot 経由の MAI モデル）。3社とも、記録された実モデル名が指定どおりであることを確認したうえで「独立した1票」として数えている</td>
+<td>2026/12/5</td>
+</tr>
+<tr>
+<td>実証済み</td>
+<td>DSS（デジタルスキル標準）の一部を出典にした10問の確認クイズを生成し、3社レビューのあと、講師が10問すべての採用を決めた</td>
+<td>2026/12/5</td>
+</tr>
+<tr>
+<td>実証済み</td>
+<td>採用したクイズを教室アプリ（開発版）に組み込み、受講生画面で解答、講師画面で結果を確認</td>
+<td>2026/12/6</td>
+</tr>
+<tr>
+<td>開発中</td>
+<td>人の操作回数を減らす改善（現在の運用手順では、1回のレビューに人の操作が8〜10回ある）</td>
+<td>―</td>
+</tr>
+<tr>
+<td>構想</td>
+<td>6提供元への拡張（仮称 SEXTA）、API連携、教育以外の業務への応用</td>
+<td>―</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>ここでいう「実証」は、上記の条件・日付で一度以上うまく動いたことを指します。品質保証や全自動化を意味するものではありません。</p>
+</blockquote>
+<p><img alt="QUATTROの流れ：生成 → 3社の独立レビュー → 講師の判断 → 教室へ" src="assets/quattro-flow.svg" /></p>
+<h2>このサイトの読み方</h2>
+<ol>
+<li><a href="why.html">なぜ作ったか</a>　— 一人で教室を運営しながら、AIの出力を鵜呑みにしないために</li>
+<li><a href="how.html">仕組み</a>　— 生成・独立レビュー・人の判断をどうつないでいるか</li>
+<li><a href="case-dss.html">実例：DSS教材</a>　— 10問のクイズができるまで</li>
+<li><a href="safety.html">安全とHuman Gate</a>　— 「AIが易しすぎると言った」をどう扱ったか</li>
+<li><a href="history.html">開発の記録</a>　— うまくいかなかったことも含めて</li>
+<li><a href="roadmap.html">これから</a>　— 改善予定と、構想段階の話</li>
+</ol>
+<h2>関連ページ</h2>
+<table>
+<thead>
+<tr>
+<th>ページ</th>
+<th>役割</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://komugi-pc-school.tank.jp/" target="_blank" rel="noopener">こむぎパソコン教室 Web</a></td>
+<td>取り組み全体への入口</td>
+</tr>
+<tr>
+<td>SEXTA for Education（準備中）</td>
+<td>教育での用途と、サービス化の構想</td>
+</tr>
+<tr>
+<td>ポートフォリオ（準備中）</td>
+<td>運営者の経験・実績</td>
+</tr>
+</tbody>
+</table>
+<p>このサイトは QUATTRO の<strong>技術的な根拠と開発記録</strong>を担当します。製品のソースコード、教材本文、生徒情報は公開していません。</p></main><footer>こむぎパソコン教室（岩手県北上市）｜最終更新 2026年12月6日</footer></body></html>

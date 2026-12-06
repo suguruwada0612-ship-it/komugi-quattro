@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>実例：DSS教材｜QUATTRO</title><meta name="description" content="複数AIの独立レビューと人の判断で教材をつくる — こむぎパソコン教室の技術実証と開発記録">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><a class="brand" href="index.html">QUATTRO</a><nav><a href="index.html">トップ</a><a href="why.html">なぜ作ったか</a><a href="how.html">仕組み</a><a href="case-dss.html" aria-current="page">実例：DSS教材</a><a href="safety.html">安全とHuman Gate</a><a href="history.html">開発の記録</a><a href="roadmap.html">これから</a></nav></header>
+<main><h1>実例：DSS教材</h1>
+<p><a href="index.html">← トップ</a></p>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>実証済み</td>
+<td>DSSの一部を出典に10問を生成 → 3社レビュー → 講師が10問採用 → 教室アプリ（開発版）で解答・結果表示（2026年12月5〜6日）</td>
+</tr>
+<tr>
+<td>開発中</td>
+<td>レビュー担当モデルの更新後の指摘の整理と、それを踏まえた次版</td>
+</tr>
+<tr>
+<td>公開しないもの</td>
+<td>問題文・選択肢・出典本文、教材画面</td>
+</tr>
+</tbody>
+</table>
+<h2>出典</h2>
+<p>経済産業省と IPA が公開している「デジタルスキル標準（DSS）ver.2.0」（2026年4月公表）のうち、DXリテラシー標準（DSS-L）の「What：データ」の4つの小項目を出典にしました。</p>
+<ul>
+<li>一次資料：<a href="https://www.ipa.go.jp/jinzai/skill-standard/dss/about.html" target="_blank" rel="noopener">IPA デジタルスキル標準（DSS）策定の背景・目的</a>、<a href="https://www.ipa.go.jp/jinzai/skill-standard/dss/download.html" target="_blank" rel="noopener">ダウンロードページ</a>（確認日：2026年12月6日）</li>
+</ul>
+<p>出典PDFはファイルのハッシュ値で固定し、生成とレビューが同じ版を見ていることを確かめています。</p>
+<h2>流れと結果</h2>
+<table>
+<thead>
+<tr>
+<th>日付</th>
+<th>段階</th>
+<th>結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12月5日</td>
+<td>生成（OpenAI Codex）</td>
+<td>4つの小項目に 3・3・2・2問を割り当てた10問。正解の記号が偏っていないことを自動で検査</td>
+</tr>
+<tr>
+<td>12月5日</td>
+<td>1回目のレビュー</td>
+<td>Claude の応答は形式適合。Gemini と Copilot は返事の形式が合わず不採用（仕組み側を修正）</td>
+</tr>
+<tr>
+<td>12月5日</td>
+<td>2回目のレビュー</td>
+<td><strong>3社とも応答保存・形式適合・提供元確認済み</strong>。重大（High）と判定された指摘は0件。集計結果は「人の確認が必要」</td>
+</tr>
+<tr>
+<td>12月5日</td>
+<td>Human Gate</td>
+<td><strong>講師が10問すべてを採用</strong>（理由は<a href="safety.html">安全とHuman Gate</a>）</td>
+</tr>
+<tr>
+<td>12月6日</td>
+<td>レビュー担当モデルの更新</td>
+<td>Gemini を上位モデルに更新して再レビュー。3社とも応答保存・形式適合。指摘の中身は整理中</td>
+</tr>
+<tr>
+<td>12月6日</td>
+<td>教室への組み込み</td>
+<td>受講生画面で10問を解答し、講師画面で結果を確認（開発版）</td>
+</tr>
+</tbody>
+</table>
+<h2>指摘0件でも「よい」とは言わない</h2>
+<p>2回目のレビューで、Gemini（軽量モデル）は全観点を「問題なし」とし、根拠の文も同じ文の繰り返しでした。<strong>指摘が0件であることは、正しさの証拠ではありません。</strong> 浅いレビューの可能性があると判断し、Gemini を上位モデルに更新しました。</p>
+<p>更新したモデルでは、事前に仕組みの外で試した段階で、10問中9問に計12件の具体的な指摘（言い回し、選択肢の作り方など）が返ってきました。この事前確認は参考扱いで、正式なレビュー結果の整理は次の作業です。</p>
+<h2>数字の扱い</h2>
+<p>このページの件数は、すべて<strong>この10問の候補</strong>に対するものです。教室アプリ全体の品質や、別の教材の結果を表すものではありません。</p>
+<p><a href="safety.html">次：安全とHuman Gate →</a></p></main><footer>こむぎパソコン教室（岩手県北上市）｜最終更新 2026年12月6日</footer></body></html>

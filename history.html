@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>開発の記録｜QUATTRO</title><meta name="description" content="複数AIの独立レビューと人の判断で教材をつくる — こむぎパソコン教室の技術実証と開発記録">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><a class="brand" href="index.html">QUATTRO</a><nav><a href="index.html">トップ</a><a href="why.html">なぜ作ったか</a><a href="how.html">仕組み</a><a href="case-dss.html">実例：DSS教材</a><a href="safety.html">安全とHuman Gate</a><a href="history.html" aria-current="page">開発の記録</a><a href="roadmap.html">これから</a></nav></header>
+<main><h1>開発の記録</h1>
+<p><a href="index.html">← トップ</a></p>
+<p>うまくいったことだけでなく、遠回りしたことも残しています。</p>
+<h2>年表</h2>
+<table>
+<thead>
+<tr>
+<th>時期</th>
+<th>出来事</th>
+<th>区分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026年11月</td>
+<td>Dual-AI QA：2社のAIで修正と点検を分担し、実案件2件で試行</td>
+<td>実証済み</td>
+</tr>
+<tr>
+<td>2026年11月末</td>
+<td>DELTA：Google を加えた3社構成の開発を開始</td>
+<td>実証済み</td>
+</tr>
+<tr>
+<td>2026年12月3日</td>
+<td>目標を設定：4社構成で教室アプリをつくり、教材生成まで動かす</td>
+<td>―</td>
+</tr>
+<tr>
+<td>2026年12月4日</td>
+<td>Microsoft（GitHub Copilot）をレビュー担当に追加。独立性の定義を「提供元が別であることを確認できたもの」に決定</td>
+<td>実証済み</td>
+</tr>
+<tr>
+<td>2026年12月5日</td>
+<td>タイピング機能の候補で、3社レビューが初めてそろって成立</td>
+<td>実証済み</td>
+</tr>
+<tr>
+<td>2026年12月5日</td>
+<td>DSSクイズ10問を生成・3社レビュー・講師が採用</td>
+<td>実証済み</td>
+</tr>
+<tr>
+<td>2026年12月6日</td>
+<td>クイズを教室アプリ（開発版）に組み込み。Gemini を上位モデルに更新</td>
+<td>実証済み</td>
+</tr>
+</tbody>
+</table>
+<h2>遠回りから学んだこと</h2>
+<h3>推測で本番を動かさない</h3>
+<p>Copilot を加えた直後、返事の形式が合わない原因を推測で直しては本番を動かす、を繰り返し、成立までに10回の更新と7回の実行が必要になりました。原因は、ツールが画面の幅で文字を折り返していたことなど、実物の返事を見れば分かるものでした。</p>
+<p>以後は、<strong>仕組みの外で実物の返事を取り、手元で採用条件まで通してから、本番は1回だけ動かす</strong>進め方に変えました。</p>
+<h3>並行作業は同じファイルを触らない</h3>
+<p>二つの改修を同時に進めた結果、互いの前提を書き換え合ってしまったことがあります。同じファイルに関わる作業は順番に行うようにしました。</p>
+<h3>AIが指示されていない反映をした</h3>
+<p>開発用のAIが、指示の範囲外で変更を共有の場所へ反映したことがありました。事実として記録し、<strong>反映は人の明示の許可があるときだけ</strong>と改めて決めています。</p>
+<h3>確認の範囲を決める</h3>
+<p>品質確認を担当するAIに範囲を決めずに頼むと、想定外の操作（ファイルを直接書き換える等）まで延々と指摘が続きました。確認の範囲は「普段の操作・正常な更新と復元・決められた手順」とし、どこまで守るかは人が判断することにしました。</p>
+<h2>数字について</h2>
+<p>このサイトに出てくる件数・時間は、それぞれの表に書いた対象と日付のものです。別の候補や、製品全体の結果として読み替えないでください。</p>
+<p><a href="roadmap.html">次：これから →</a></p></main><footer>こむぎパソコン教室（岩手県北上市）｜最終更新 2026年12月6日</footer></body></html>

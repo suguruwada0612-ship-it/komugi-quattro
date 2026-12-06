@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>これから｜QUATTRO</title><meta name="description" content="複数AIの独立レビューと人の判断で教材をつくる — こむぎパソコン教室の技術実証と開発記録">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><a class="brand" href="index.html">QUATTRO</a><nav><a href="index.html">トップ</a><a href="why.html">なぜ作ったか</a><a href="how.html">仕組み</a><a href="case-dss.html">実例：DSS教材</a><a href="safety.html">安全とHuman Gate</a><a href="history.html">開発の記録</a><a href="roadmap.html" aria-current="page">これから</a></nav></header>
+<main><h1>これから</h1>
+<p><a href="index.html">← トップ</a></p>
+<p>このページの内容は、<strong>実証済みのものではありません。</strong></p>
+<h2>開発中：人の操作を減らす</h2>
+<table>
+<thead>
+<tr>
+<th>課題</th>
+<th>いま</th>
+<th>目標</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1回のレビューで人が行う操作</td>
+<td>8〜10回（運用手順から数えた値。人の実操作時間は未計測）</td>
+<td>「承認」と「判断」の2回</td>
+</tr>
+<tr>
+<td>承認から結果まで</td>
+<td>約14〜19分（2回の記録時刻から算出）</td>
+<td>待ち時間中に人が画面を見ていなくてよい形（完了の通知）</td>
+</tr>
+<tr>
+<td>結果の確認</td>
+<td>長い一覧から必要な情報を探す</td>
+<td>判断に必要な情報を1画面にまとめる</td>
+</tr>
+<tr>
+<td>毎日の再ログイン</td>
+<td>レビュー担当の一つで、状態の確認が1日を過ぎると止まる</td>
+<td>保存済みのログインで状態を取り直す（安全確認は残す）</td>
+</tr>
+<tr>
+<td>ツールの版更新</td>
+<td>版が変わると返事の形式が崩れる可能性</td>
+<td>版更新の前に、過去の成功例で自動確認</td>
+</tr>
+</tbody>
+</table>
+<p>順番と時期は、教室運営とのバランスを見て決めます。</p>
+<h2>構想：SEXTA（仮称）</h2>
+<table>
+<thead>
+<tr>
+<th>構想</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6提供元</td>
+<td>現在の4社に、別の提供元（例：Mistral、xAI）を加える</td>
+</tr>
+<tr>
+<td>API・クラウド</td>
+<td>手元のPCで動かしている部分を、API連携やクラウドでの分散実行へ</td>
+</tr>
+<tr>
+<td>教育以外</td>
+<td>経理・在庫・勤怠・シフトなど、中小企業の業務改善への応用</td>
+</tr>
+</tbody>
+</table>
+<p>名称「SEXTA Human Gate for Education」「HYPER AI Orchestration」は、いずれも検討中の仮称です。教育での用途とサービス化の構想を紹介する、SEXTA for Education のページは準備中です。</p>
+<h2>費用について</h2>
+<p>今回の実証は、既存の定額契約（Anthropic・OpenAI・GitHub Copilot）と、Gemini の無料枠を使う実行条件で行いました。Claude については、定額契約の状態を送信前に確かめ、確かめられなければ送信しない仕組みにしています。<strong>実際の請求額との照合はしていません。</strong> これは今回の実証の条件の説明であり、追加費用がゼロであることや、今後の提供価格を示すものではありません。</p>
+<h2>似た取り組みについて</h2>
+<p>複数のAIを組み合わせる取り組みは、ほかにも多くあります。このサイトで他の取り組みに触れる場合は、公式の公開情報を出典として示し、同じ実装・同等の性能・提携関係があるかのような書き方はしません。</p>
+<p><a href="index.html">トップへ戻る</a></p></main><footer>こむぎパソコン教室（岩手県北上市）｜最終更新 2026年12月6日</footer></body></html>

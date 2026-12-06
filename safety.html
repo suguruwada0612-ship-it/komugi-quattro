@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>安全とHuman Gate｜QUATTRO</title><meta name="description" content="複数AIの独立レビューと人の判断で教材をつくる — こむぎパソコン教室の技術実証と開発記録">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><a class="brand" href="index.html">QUATTRO</a><nav><a href="index.html">トップ</a><a href="why.html">なぜ作ったか</a><a href="how.html">仕組み</a><a href="case-dss.html">実例：DSS教材</a><a href="safety.html" aria-current="page">安全とHuman Gate</a><a href="history.html">開発の記録</a><a href="roadmap.html">これから</a></nav></header>
+<main><h1>安全とHuman Gate</h1>
+<p><a href="index.html">← トップ</a></p>
+<table>
+<thead>
+<tr>
+<th>区分</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>実証済み</td>
+<td>AIの指摘を講師が対象者・目的に照らして判断し、採否と理由を記録した（2026年12月5日）</td>
+</tr>
+<tr>
+<td>開発中</td>
+<td>レビュー依頼に対象者・学習目的を最初から含める</td>
+</tr>
+</tbody>
+</table>
+<h2>Human Gate とは</h2>
+<p>AIのレビュー結果を受け取ったあと、<strong>人が品質・安全・実施してよいかを判断する関門</strong>です。AIの指摘を「採点結果」としてそのまま使うのではなく、判断材料の一つとして扱います。</p>
+<p><img alt="Human Gate：AIの指摘と人の判断を分ける" src="assets/human-gate.svg" /></p>
+<h2>例：「易しすぎる」という指摘</h2>
+<p>DSSクイズのレビューで、AIから「易しすぎる」、また2社から「選択肢の形から正解が推測できる」という趣旨の指摘がありました。</p>
+<p>レビュー依頼には対象者と学習目的を明示していなかったため、「易しすぎる」という評価だけで採否を決めませんでした。講師は次の点を確かめたうえで、<strong>10問すべてを採用</strong>しました（2026年12月5日）。</p>
+<table>
+<thead>
+<tr>
+<th>講師が確かめたこと</th>
+<th>この教材での判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>対象者</td>
+<td>教室の受講生（40〜60代のIT初心者が中心）</td>
+</tr>
+<tr>
+<td>学習目的</td>
+<td>DSSに出てくる用語の意味を理解すること</td>
+</tr>
+<tr>
+<td>到達目標</td>
+<td>用語の意味を区別できること。正解を選ぶには、周辺の用語も理解している必要がある作りになっている</td>
+</tr>
+</tbody>
+</table>
+<p>選択肢の作り方に関する指摘と、レビュー依頼に対象者・学習目的を書いていなかったことは、次版の課題として記録しました。</p>
+<h2>AIの指摘と人の判断を分ける</h2>
+<table>
+<thead>
+<tr>
+<th>AIがすること</th>
+<th>人がすること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>決められた観点で候補を読み、気になる点を挙げる</td>
+<td>対象者・学習目的・到達目標を決める</td>
+</tr>
+<tr>
+<td>指摘の重さの目安をつける</td>
+<td>指摘ごとに採用・修正・保留を決め、理由を残す</td>
+</tr>
+<tr>
+<td>―</td>
+<td>指摘がないことや、多数のAIが同意したことを、正しさの根拠にしない</td>
+</tr>
+</tbody>
+</table>
+<h2>守っていること</h2>
+<ul>
+<li>このDSS教材のレビューでは、公開資料（DSS）に基づく教材候補を対象とし、生徒情報は送っていない（QUATTROの他の案件では、非公開のプログラムコードをレビュー対象にすることもある）</li>
+<li>Gemini は無料枠で使っているため、送信内容の扱いについて提供元の利用規約を確認し、そのうえでこの教材候補を送ることを講師が了承した（<a href="https://aistudio.google.com/docs/terms" target="_blank" rel="noopener">Gemini API 追加利用規約</a>、確認日：2026年12月6日）</li>
+<li>レビュー担当のAIにはファイル編集をさせない</li>
+<li>本番に反映する操作は、人の明示の許可があるときだけ行う</li>
+</ul>
+<p><a href="history.html">次：開発の記録 →</a></p></main><footer>こむぎパソコン教室（岩手県北上市）｜最終更新 2026年12月6日</footer></body></html>
