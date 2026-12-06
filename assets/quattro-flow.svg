@@ -1,36 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 600" role="img" aria-labelledby="t d" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 600" role="img" aria-labelledby="t d" font-family="Meiryo,'メイリオ','Yu Gothic',sans-serif">
 <title id="t">QUATTROの流れ</title>
 <desc id="d">出典から生成担当が候補を作り、提供元の異なる3つのレビュー担当が互いの結果を見ずにレビューし、応答・形式・提供元の確認を経て、講師が採否を判断し、教室で使う。</desc>
-<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555"/></marker></defs>
-<rect width="440" height="600" fill="#fff"/>
-<rect x="90" y="12" width="260" height="58" rx="10" fill="#f1f3f5" stroke="#868e96"/>
-<text x="220" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">出典（公開資料）</text>
-<text x="220" y="60" text-anchor="middle" font-size="14" fill="#495057">版をハッシュ値で固定</text>
-<line x1="220" y1="70" x2="220" y2="98" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
-<rect x="70" y="100" width="300" height="62" rx="10" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="2"/>
-<text x="220" y="127" text-anchor="middle" font-size="19" font-weight="700" fill="#1864ab">生成（1系統）</text>
-<text x="220" y="150" text-anchor="middle" font-size="15" fill="#1864ab">OpenAI Codex</text>
-<line x1="220" y1="162" x2="75" y2="204" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
-<line x1="220" y1="162" x2="220" y2="204" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
-<line x1="220" y1="162" x2="365" y2="204" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#479D89"/></marker></defs>
+<rect width="440" height="600" rx="18" fill="#131C20"/>
+<rect x="90" y="12" width="260" height="58" rx="10" fill="#192A2C" stroke="#395851"/>
+<text x="220" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">出典（公開資料）</text>
+<text x="220" y="60" text-anchor="middle" font-size="14" fill="#B7CDC6">版をハッシュ値で固定</text>
+<line x1="220" y1="70" x2="220" y2="98" stroke="#479D89" stroke-width="2" marker-end="url(#a)"/>
+<rect x="70" y="100" width="300" height="62" rx="10" fill="#1A3430" stroke="#9FE5CF" stroke-width="2"/>
+<text x="220" y="127" text-anchor="middle" font-size="19" font-weight="700" fill="#D4F8E9">生成（1系統）</text>
+<text x="220" y="150" text-anchor="middle" font-size="15" fill="#D4F8E9">OpenAI Codex</text>
+<line x1="220" y1="162" x2="75" y2="204" stroke="#479D89" stroke-width="2" marker-end="url(#a)"/>
+<line x1="220" y1="162" x2="220" y2="204" stroke="#479D89" stroke-width="2" marker-end="url(#a)"/>
+<line x1="220" y1="162" x2="365" y2="204" stroke="#479D89" stroke-width="2" marker-end="url(#a)"/>
 <g text-anchor="middle">
-<rect x="8" y="206" width="134" height="80" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
-<text x="75" y="232" font-size="15" font-weight="700" fill="#d9480f">レビュー</text><text x="75" y="254" font-size="15" fill="#d9480f">Anthropic</text><text x="75" y="275" font-size="14" fill="#d9480f">Claude</text>
-<rect x="153" y="206" width="134" height="80" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
-<text x="220" y="232" font-size="15" font-weight="700" fill="#d9480f">レビュー</text><text x="220" y="254" font-size="15" fill="#d9480f">Google</text><text x="220" y="275" font-size="14" fill="#d9480f">Gemini</text>
-<rect x="298" y="206" width="134" height="80" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
-<text x="365" y="232" font-size="15" font-weight="700" fill="#d9480f">レビュー</text><text x="365" y="254" font-size="15" fill="#d9480f">Microsoft</text><text x="365" y="275" font-size="14" fill="#d9480f">Copilot経由</text>
+<rect x="8" y="206" width="134" height="80" rx="10" fill="#192A2C" stroke="#479D89" stroke-width="2"/>
+<text x="75" y="232" font-size="15" font-weight="700" fill="#9FE5CF">レビュー</text><text x="75" y="254" font-size="15" fill="#9FE5CF">Anthropic</text><text x="75" y="275" font-size="14" fill="#9FE5CF">Claude</text>
+<rect x="153" y="206" width="134" height="80" rx="10" fill="#192A2C" stroke="#479D89" stroke-width="2"/>
+<text x="220" y="232" font-size="15" font-weight="700" fill="#9FE5CF">レビュー</text><text x="220" y="254" font-size="15" fill="#9FE5CF">Google</text><text x="220" y="275" font-size="14" fill="#9FE5CF">Gemini</text>
+<rect x="298" y="206" width="134" height="80" rx="10" fill="#192A2C" stroke="#479D89" stroke-width="2"/>
+<text x="365" y="232" font-size="15" font-weight="700" fill="#9FE5CF">レビュー</text><text x="365" y="254" font-size="15" fill="#9FE5CF">Microsoft</text><text x="365" y="275" font-size="14" fill="#9FE5CF">Copilot経由</text>
 </g>
-<text x="220" y="310" text-anchor="middle" font-size="14" fill="#495057">互いの結果を見ずに別々にレビュー</text>
-<text x="220" y="330" text-anchor="middle" font-size="14" fill="#495057">（読み取り専用）</text>
-<line x1="220" y1="336" x2="220" y2="358" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
-<rect x="30" y="360" width="380" height="70" rx="10" fill="#f8f9fa" stroke="#495057"/>
-<text x="220" y="388" text-anchor="middle" font-size="16" font-weight="700" fill="#212529">確認：応答 → 形式 → 提供元</text>
-<text x="220" y="414" text-anchor="middle" font-size="14" fill="#495057">指定どおりの実モデルだけを「1票」に</text>
-<line x1="220" y1="430" x2="220" y2="456" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
-<rect x="40" y="458" width="360" height="70" rx="10" fill="#ebfbee" stroke="#2f9e44" stroke-width="2.5"/>
-<text x="220" y="487" text-anchor="middle" font-size="19" font-weight="700" fill="#2b8a3e">Human Gate（講師）</text>
-<text x="220" y="512" text-anchor="middle" font-size="14" fill="#2b8a3e">対象者・目的に照らして採否と理由を決める</text>
-<line x1="220" y1="528" x2="220" y2="554" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
-<text x="220" y="582" text-anchor="middle" font-size="18" font-weight="700" fill="#212529">教室で使う</text>
+<text x="220" y="310" text-anchor="middle" font-size="14" fill="#B7CDC6">互いの結果を見ずに別々にレビュー</text>
+<text x="220" y="330" text-anchor="middle" font-size="14" fill="#B7CDC6">（読み取り専用）</text>
+<line x1="220" y1="336" x2="220" y2="358" stroke="#479D89" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="360" width="380" height="70" rx="10" fill="#192A2C" stroke="#B7CDC6"/>
+<text x="220" y="388" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">確認：応答 → 形式 → 提供元</text>
+<text x="220" y="414" text-anchor="middle" font-size="14" fill="#B7CDC6">指定どおりの実モデルだけを「1票」に</text>
+<line x1="220" y1="430" x2="220" y2="456" stroke="#479D89" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="458" width="360" height="70" rx="10" fill="#9FE5CF" stroke="#D4F8E9" stroke-width="2.5"/>
+<text x="220" y="487" text-anchor="middle" font-size="19" font-weight="700" fill="#08090B">Human Gate（講師）</text>
+<text x="220" y="512" text-anchor="middle" font-size="13" fill="#08090B">対象者・目的に照らして採否と理由を決める</text>
+<line x1="220" y1="528" x2="220" y2="554" stroke="#479D89" stroke-width="2" marker-end="url(#a)"/>
+<text x="220" y="582" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">教室で使う</text>
 </svg>

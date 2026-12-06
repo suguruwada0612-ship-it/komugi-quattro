@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 488" role="img" aria-labelledby="architecture-title architecture-desc" font-family="Meiryo,'メイリオ','Yu Gothic',sans-serif">
+<title id="architecture-title">生成1系統・独立レビュー3系統・Human Gate</title>
+<desc id="architecture-desc">OpenAI Codexが候補を生成し、Anthropic Claude、Google Gemini、MicrosoftのGitHub Copilot経由のモデルが互いの結果を見ずに独立レビューする。応答・形式・提供元の確認を経て、最後は講師が採用・修正・不採用を判断する。</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#9FE5CF" stroke-width="1.6"/></marker>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#479D89" opacity=".22"/></pattern>
+</defs>
+<rect x="1" y="1" width="538" height="486" rx="22" fill="#131C20" stroke="#2B4440"/>
+<rect x="2" y="2" width="536" height="484" rx="22" fill="url(#grid)"/>
+<g fill="none" stroke="#479D89" stroke-width="1.6">
+  <path d="M270 111V137H90V162" marker-end="url(#arrow)"/>
+  <path d="M270 137V162" marker-end="url(#arrow)"/>
+  <path d="M270 137H450V162" marker-end="url(#arrow)"/>
+  <path d="M90 244V287H270V309" marker-end="url(#arrow)"/>
+  <path d="M270 244V287"/>
+  <path d="M450 244V287H270"/>
+  <path d="M270 356V382" marker-end="url(#arrow)"/>
+</g>
+<g text-anchor="middle">
+  <rect x="152" y="25" width="236" height="86" rx="12" fill="#1A3430" stroke="#9FE5CF" stroke-width="1.5"/>
+  <text x="270" y="49" fill="#9FE5CF" font-size="11" letter-spacing="2">01 / GENERATE</text>
+  <text x="270" y="77" fill="#FFFFFF" font-size="21" font-weight="700">OpenAI Codex</text>
+  <text x="270" y="98" fill="#D4F8E9" font-size="12">生成担当 · 1系統</text>
+  <rect x="14" y="164" width="152" height="80" rx="10" fill="#131C20" stroke="#479D89"/>
+  <rect x="194" y="164" width="152" height="80" rx="10" fill="#131C20" stroke="#479D89"/>
+  <rect x="374" y="164" width="152" height="80" rx="10" fill="#131C20" stroke="#479D89"/>
+  <text x="90" y="189" fill="#B7CDC6" font-size="12">Anthropic</text>
+  <text x="90" y="216" fill="#D4F8E9" font-size="21" font-weight="700">Claude</text>
+  <text x="270" y="189" fill="#B7CDC6" font-size="12">Google</text>
+  <text x="270" y="216" fill="#D4F8E9" font-size="21" font-weight="700">Gemini</text>
+  <text x="450" y="189" fill="#B7CDC6" font-size="12">Microsoft</text>
+  <text x="450" y="215" fill="#D4F8E9" font-size="16" font-weight="700">Copilot経由</text>
+  <rect x="129" y="257" width="282" height="22" rx="11" fill="#131C20"/>
+  <text x="270" y="272" fill="#9FE5CF" font-size="12">3系統の独立レビュー · 互いの結果を見ない</text>
+  <rect x="116" y="311" width="308" height="45" rx="9" fill="#192A2C" stroke="#395851"/>
+  <text x="270" y="339" fill="#D4F8E9" font-size="15">応答・形式・提供元の確認</text>
+  <rect x="86" y="384" width="368" height="78" rx="12" fill="#9FE5CF"/>
+  <text x="270" y="409" fill="#245C4E" font-size="10" font-weight="700" letter-spacing="2">HUMAN DECISION</text>
+  <text x="270" y="435" fill="#08090B" font-size="23" font-weight="700">Human Gate</text>
+  <text x="270" y="453" fill="#131C20" font-size="12">講師が判断 · 採用 / 修正 / 不採用</text>
+</g>
+</svg>

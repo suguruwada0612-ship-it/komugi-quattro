@@ -1,45 +1,55 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>なぜ作ったか｜QUATTRO</title><meta name="description" content="複数AIの独立レビューと人の判断で教材をつくる — こむぎパソコン教室の技術実証と開発記録">
-<link rel="stylesheet" href="assets/style.css"></head><body>
-<header><a class="brand" href="index.html">QUATTRO</a><nav><a href="index.html">トップ</a><a href="why.html" aria-current="page">なぜ作ったか</a><a href="how.html">仕組み</a><a href="case-dss.html">実例：DSS教材</a><a href="safety.html">安全とHuman Gate</a><a href="history.html">開発の記録</a><a href="roadmap.html">これから</a></nav></header>
-<main><h1>なぜ作ったか</h1>
-<p><a href="index.html">← トップ</a></p>
-<table>
+<link rel="stylesheet" href="assets/style.css">
+<meta name="theme-color" content="#08090B"></head><body class="article-page">
+<a class="skip-link" href="#main">本文へ移動</a><header class="site-header"><div class="shell header-inner"><a class="brand" href="index.html" aria-label="QUATTRO トップ"><span>QUATTRO</span><small>TECHNOLOGY &amp; HUMAN GATE</small></a><nav class="desktop-nav" aria-label="メインナビゲーション"><a href="index.html">トップ</a>
+<a href="why.html" aria-current="page">なぜ作ったか</a>
+<a href="how.html">仕組み</a>
+<a href="case-dss.html">実例：DSS教材</a>
+<a href="safety.html">安全とHuman Gate</a>
+<a href="history.html">開発の記録</a>
+<a href="roadmap.html">これから</a></nav><details class="mobile-menu"><summary>メニュー<span aria-hidden="true">＋</span></summary><nav aria-label="モバイルナビゲーション"><a href="index.html">トップ</a>
+<a href="why.html" aria-current="page">なぜ作ったか</a>
+<a href="how.html">仕組み</a>
+<a href="case-dss.html">実例：DSS教材</a>
+<a href="safety.html">安全とHuman Gate</a>
+<a href="history.html">開発の記録</a>
+<a href="roadmap.html">これから</a></nav></details></div></header>
+<main id="main"><section class="page-hero shell"><div><p class="eyebrow">01 / PHILOSOPHY</p><h1>なぜ作ったか</h1><p>AIの速さを、人の判断力につなぐ。</p></div><span class="chapter-number" aria-hidden="true">01</span></section><div class="records" id="evidence"><div class="shell article-layout"><aside class="toc"><p class="eyebrow">ON THIS PAGE</p><nav aria-label="このページの目次"><a href="#section-1">一人で回す教室と生成AI</a><a href="#section-2">一つのAIでは足りない理由</a><a href="#section-3">「AIでできる」から「地力が問われる」へ</a><a href="#section-4">前身</a></nav><div class="toc-foot">QUATTRO<br><span>TECHNICAL RECORDS</span></div></aside><article class="prose" aria-label="なぜ作ったかの技術記録"><div class="article-intro"><p><a href="index.html">← トップ</a></p>
+<div class="data-table"><table class="cols-2">
 <thead>
 <tr>
-<th>区分</th>
-<th>内容</th>
+<th scope="col">区分</th>
+<th scope="col">内容</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>実証済み</td>
-<td>教室運営の中で、教材生成とアプリ開発にこの仕組みを実際に使った</td>
-</tr>
-<tr>
-<td>構想</td>
-<td>同じ考え方を、教室以外の業務改善に広げること</td>
-</tr>
+<tr><td data-label="区分"><div class="cell-content"><span class="status status-proven">実証済み</span></div></td>
+<td data-label="内容"><div class="cell-content">教室運営の中で、教材生成とアプリ開発にこの仕組みを実際に使った</div></td></tr>
+<tr><td data-label="区分"><div class="cell-content"><span class="status status-concept">構想</span></div></td>
+<td data-label="内容"><div class="cell-content">同じ考え方を、教室以外の業務改善に広げること</div></td></tr>
 </tbody>
-</table>
-<h2>一人で回す教室と生成AI</h2>
+</table></div>
+</div><section class="content-section" id="section-1"><h2>一人で回す教室と生成AI</h2>
 <p>こむぎパソコン教室は、座席6席の個別学習型の教室です。受講生は40〜60代の方が中心で、日商PC検定などの試験会場も運営しています。企画・指導・教材制作・Web・開発を一人で担っており、その負担を軽くするために生成AIを日常的に使っています。</p>
 <p>一方で、AIが作った教材やコードをそのまま使うのは危険です。もっともらしい誤り、対象者に合わない難しさ、見落とされた例外処理は、一つのAIに「確認して」と頼むだけでは見つけきれないことがあります。</p>
-<h2>一つのAIでは足りない理由</h2>
+</section><section class="content-section" id="section-2"><h2>一つのAIでは足りない理由</h2>
 <p>同じAIに作らせて同じAIに確認させると、同じ思い込みを共有したまま「問題なし」と答える可能性があります。そこで次の3点を原則にしました。</p>
 <ol>
 <li><strong>作る係と確かめる係を分ける</strong>（生成は1系統、レビューは別の系統）</li>
 <li><strong>確かめる係は提供元が違うAIにする</strong>（同じ会社のモデルを複数並べても、独立した1票とは数えない）</li>
 <li><strong>最後に決めるのは人</strong>（AIの指摘が0件でも、多数決でも、それだけで採用しない）</li>
 </ol>
-<h2>「AIでできる」から「地力が問われる」へ</h2>
+</section><section class="content-section" id="section-3"><h2>「AIでできる」から「地力が問われる」へ</h2>
 <p>AIで簡単に作れるようになったぶん、出力を理解し、誰が・いつ・何のために使うのかを判断する力が、以前より重要になったと考えています。QUATTROは、その判断を人に残したまま、AIの速さを使うための仕組みです。</p>
-<h2>前身</h2>
+</section><section class="content-section" id="section-4"><h2>前身</h2>
 <ul>
 <li><strong>Dual-AI QA</strong>（2026年11月）：2社のAIで修正と点検を分担した仕組み</li>
 <li><strong>DELTA</strong>（2026年11月末〜）：Google を加えた3社構成</li>
 <li><strong>QUATTRO</strong>（2026年12月〜）：Microsoft（GitHub Copilot）を加え、生成1系統＋レビュー3系統に</li>
 </ul>
 <p>経緯は<a href="history.html">開発の記録</a>にまとめています。</p>
-<p><a href="how.html">次：仕組み →</a></p></main><footer>こむぎパソコン教室（岩手県北上市）｜最終更新 2026年12月6日</footer></body></html>
+<p class="chapter-next"><a href="how.html">次：仕組み →</a></p></section></article></div></div></main>
+<footer class="site-footer"><div class="shell footer-main"><div><a class="footer-brand" href="index.html">QUATTRO</a><p>技術を確かめ、判断を人に残す。</p><small>こむぎパソコン教室発の技術実証・開発記録</small></div><nav aria-label="関連サイト"><span class="eyebrow">RELATED SITES</span><a href="https://portfolio.wadasuguru.jp/" target="_blank" rel="noopener">和田 優 ポートフォリオ <span aria-hidden="true">↗</span></a><a href="https://komugi-pc-school.tank.jp/sexta-for-education/" target="_blank" rel="noopener">SEXTA for Education <span aria-hidden="true">↗</span></a><a href="https://komugi-pc-school.tank.jp/" target="_blank" rel="noopener">こむぎパソコン教室 <span aria-hidden="true">↗</span></a></nav></div><div class="shell footer-bottom"><span>こむぎパソコン教室（岩手県北上市）</span><span>最終更新 2026年12月6日</span><a href="#main">ページの先頭へ ↑</a></div></footer>
+</body></html>

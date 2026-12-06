@@ -1,85 +1,83 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>安全とHuman Gate｜QUATTRO</title><meta name="description" content="複数AIの独立レビューと人の判断で教材をつくる — こむぎパソコン教室の技術実証と開発記録">
-<link rel="stylesheet" href="assets/style.css"></head><body>
-<header><a class="brand" href="index.html">QUATTRO</a><nav><a href="index.html">トップ</a><a href="why.html">なぜ作ったか</a><a href="how.html">仕組み</a><a href="case-dss.html">実例：DSS教材</a><a href="safety.html" aria-current="page">安全とHuman Gate</a><a href="history.html">開発の記録</a><a href="roadmap.html">これから</a></nav></header>
-<main><h1>安全とHuman Gate</h1>
-<p><a href="index.html">← トップ</a></p>
-<table>
+<link rel="stylesheet" href="assets/style.css">
+<meta name="theme-color" content="#08090B"></head><body class="article-page">
+<a class="skip-link" href="#main">本文へ移動</a><header class="site-header"><div class="shell header-inner"><a class="brand" href="index.html" aria-label="QUATTRO トップ"><span>QUATTRO</span><small>TECHNOLOGY &amp; HUMAN GATE</small></a><nav class="desktop-nav" aria-label="メインナビゲーション"><a href="index.html">トップ</a>
+<a href="why.html">なぜ作ったか</a>
+<a href="how.html">仕組み</a>
+<a href="case-dss.html">実例：DSS教材</a>
+<a href="safety.html" aria-current="page">安全とHuman Gate</a>
+<a href="history.html">開発の記録</a>
+<a href="roadmap.html">これから</a></nav><details class="mobile-menu"><summary>メニュー<span aria-hidden="true">＋</span></summary><nav aria-label="モバイルナビゲーション"><a href="index.html">トップ</a>
+<a href="why.html">なぜ作ったか</a>
+<a href="how.html">仕組み</a>
+<a href="case-dss.html">実例：DSS教材</a>
+<a href="safety.html" aria-current="page">安全とHuman Gate</a>
+<a href="history.html">開発の記録</a>
+<a href="roadmap.html">これから</a></nav></details></div></header>
+<main id="main"><section class="page-hero shell"><div><p class="eyebrow">04 / HUMAN GATE</p><h1>安全とHuman Gate</h1><p>品質と採否を、最後は人が判断する。</p></div><span class="chapter-number" aria-hidden="true">04</span></section><div class="records" id="evidence"><div class="shell article-layout"><aside class="toc"><p class="eyebrow">ON THIS PAGE</p><nav aria-label="このページの目次"><a href="#section-1">Human Gate とは</a><a href="#section-2">例：「易しすぎる」という指摘</a><a href="#section-3">AIの指摘と人の判断を分ける</a><a href="#section-4">守っていること</a></nav><div class="toc-foot">QUATTRO<br><span>TECHNICAL RECORDS</span></div></aside><article class="prose" aria-label="安全とHuman Gateの技術記録"><div class="article-intro"><p><a href="index.html">← トップ</a></p>
+<div class="data-table"><table class="cols-2">
 <thead>
 <tr>
-<th>区分</th>
-<th>内容</th>
+<th scope="col">区分</th>
+<th scope="col">内容</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>実証済み</td>
-<td>AIの指摘を講師が対象者・目的に照らして判断し、採否と理由を記録した（2026年12月5日）</td>
-</tr>
-<tr>
-<td>開発中</td>
-<td>レビュー依頼に対象者・学習目的を最初から含める</td>
-</tr>
+<tr><td data-label="区分"><div class="cell-content"><span class="status status-proven">実証済み</span></div></td>
+<td data-label="内容"><div class="cell-content">AIの指摘を講師が対象者・目的に照らして判断し、採否と理由を記録した（2026年12月5日）</div></td></tr>
+<tr><td data-label="区分"><div class="cell-content"><span class="status status-development">開発中</span></div></td>
+<td data-label="内容"><div class="cell-content">レビュー依頼に対象者・学習目的を最初から含める</div></td></tr>
 </tbody>
-</table>
-<h2>Human Gate とは</h2>
+</table></div>
+</div><section class="content-section" id="section-1"><h2>Human Gate とは</h2>
 <p>AIのレビュー結果を受け取ったあと、<strong>人が品質・安全・実施してよいかを判断する関門</strong>です。AIの指摘を「採点結果」としてそのまま使うのではなく、判断材料の一つとして扱います。</p>
-<p><img alt="Human Gate：AIの指摘と人の判断を分ける" src="assets/human-gate.svg" /></p>
-<h2>例：「易しすぎる」という指摘</h2>
+<figure class="technical-diagram"><img alt="Human Gate：AIの指摘と人の判断を分ける" src="assets/human-gate.svg"></figure>
+</section><section class="content-section" id="section-2"><h2>例：「易しすぎる」という指摘</h2>
 <p>DSSクイズのレビューで、AIから「易しすぎる」、また2社から「選択肢の形から正解が推測できる」という趣旨の指摘がありました。</p>
 <p>レビュー依頼には対象者と学習目的を明示していなかったため、「易しすぎる」という評価だけで採否を決めませんでした。講師は次の点を確かめたうえで、<strong>10問すべてを採用</strong>しました（2026年12月5日）。</p>
-<table>
+<div class="data-table"><table class="cols-2">
 <thead>
 <tr>
-<th>講師が確かめたこと</th>
-<th>この教材での判断</th>
+<th scope="col">講師が確かめたこと</th>
+<th scope="col">この教材での判断</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>対象者</td>
-<td>教室の受講生（40〜60代のIT初心者が中心）</td>
-</tr>
-<tr>
-<td>学習目的</td>
-<td>DSSに出てくる用語の意味を理解すること</td>
-</tr>
-<tr>
-<td>到達目標</td>
-<td>用語の意味を区別できること。正解を選ぶには、周辺の用語も理解している必要がある作りになっている</td>
-</tr>
+<tr><td data-label="講師が確かめたこと"><div class="cell-content">対象者</div></td>
+<td data-label="この教材での判断"><div class="cell-content">教室の受講生（40〜60代のIT初心者が中心）</div></td></tr>
+<tr><td data-label="講師が確かめたこと"><div class="cell-content">学習目的</div></td>
+<td data-label="この教材での判断"><div class="cell-content">DSSに出てくる用語の意味を理解すること</div></td></tr>
+<tr><td data-label="講師が確かめたこと"><div class="cell-content">到達目標</div></td>
+<td data-label="この教材での判断"><div class="cell-content">用語の意味を区別できること。正解を選ぶには、周辺の用語も理解している必要がある作りになっている</div></td></tr>
 </tbody>
-</table>
+</table></div>
 <p>選択肢の作り方に関する指摘と、レビュー依頼に対象者・学習目的を書いていなかったことは、次版の課題として記録しました。</p>
-<h2>AIの指摘と人の判断を分ける</h2>
-<table>
+</section><section class="content-section" id="section-3"><h2>AIの指摘と人の判断を分ける</h2>
+<div class="data-table"><table class="cols-2">
 <thead>
 <tr>
-<th>AIがすること</th>
-<th>人がすること</th>
+<th scope="col">AIがすること</th>
+<th scope="col">人がすること</th>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>決められた観点で候補を読み、気になる点を挙げる</td>
-<td>対象者・学習目的・到達目標を決める</td>
-</tr>
-<tr>
-<td>指摘の重さの目安をつける</td>
-<td>指摘ごとに採用・修正・保留を決め、理由を残す</td>
-</tr>
-<tr>
-<td>―</td>
-<td>指摘がないことや、多数のAIが同意したことを、正しさの根拠にしない</td>
-</tr>
+<tr><td data-label="AIがすること"><div class="cell-content">決められた観点で候補を読み、気になる点を挙げる</div></td>
+<td data-label="人がすること"><div class="cell-content">対象者・学習目的・到達目標を決める</div></td></tr>
+<tr><td data-label="AIがすること"><div class="cell-content">指摘の重さの目安をつける</div></td>
+<td data-label="人がすること"><div class="cell-content">指摘ごとに採用・修正・保留を決め、理由を残す</div></td></tr>
+<tr><td data-label="AIがすること"><div class="cell-content">―</div></td>
+<td data-label="人がすること"><div class="cell-content">指摘がないことや、多数のAIが同意したことを、正しさの根拠にしない</div></td></tr>
 </tbody>
-</table>
-<h2>守っていること</h2>
+</table></div>
+</section><section class="content-section" id="section-4"><h2>守っていること</h2>
 <ul>
 <li>このDSS教材のレビューでは、公開資料（DSS）に基づく教材候補を対象とし、生徒情報は送っていない（QUATTROの他の案件では、非公開のプログラムコードをレビュー対象にすることもある）</li>
 <li>Gemini は無料枠で使っているため、送信内容の扱いについて提供元の利用規約を確認し、そのうえでこの教材候補を送ることを講師が了承した（<a href="https://aistudio.google.com/docs/terms" target="_blank" rel="noopener">Gemini API 追加利用規約</a>、確認日：2026年12月6日）</li>
 <li>レビュー担当のAIにはファイル編集をさせない</li>
 <li>本番に反映する操作は、人の明示の許可があるときだけ行う</li>
 </ul>
-<p><a href="history.html">次：開発の記録 →</a></p></main><footer>こむぎパソコン教室（岩手県北上市）｜最終更新 2026年12月6日</footer></body></html>
+<p class="chapter-next"><a href="history.html">次：開発の記録 →</a></p></section></article></div></div></main>
+<footer class="site-footer"><div class="shell footer-main"><div><a class="footer-brand" href="index.html">QUATTRO</a><p>技術を確かめ、判断を人に残す。</p><small>こむぎパソコン教室発の技術実証・開発記録</small></div><nav aria-label="関連サイト"><span class="eyebrow">RELATED SITES</span><a href="https://portfolio.wadasuguru.jp/" target="_blank" rel="noopener">和田 優 ポートフォリオ <span aria-hidden="true">↗</span></a><a href="https://komugi-pc-school.tank.jp/sexta-for-education/" target="_blank" rel="noopener">SEXTA for Education <span aria-hidden="true">↗</span></a><a href="https://komugi-pc-school.tank.jp/" target="_blank" rel="noopener">こむぎパソコン教室 <span aria-hidden="true">↗</span></a></nav></div><div class="shell footer-bottom"><span>こむぎパソコン教室（岩手県北上市）</span><span>最終更新 2026年12月6日</span><a href="#main">ページの先頭へ ↑</a></div></footer>
+</body></html>

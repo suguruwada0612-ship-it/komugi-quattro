@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 470" role="img" aria-labelledby="t d" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 470" role="img" aria-labelledby="t d" font-family="Meiryo,'メイリオ','Yu Gothic',sans-serif">
 <title id="t">Human Gate：AIの指摘と人の判断を分ける</title>
 <desc id="d">上はAIの指摘（材料）、下は講師の判断（決定）。対象者・学習目的・到達目標を確認して採用・修正・保留と理由を記録する。指摘0件や多数決だけでは正しいと決めない。</desc>
-<rect width="440" height="470" fill="#fff"/>
-<rect x="12" y="10" width="416" height="150" rx="12" fill="#fff4e6" stroke="#e8590c" stroke-width="2"/>
-<text x="220" y="40" text-anchor="middle" font-size="18" font-weight="700" fill="#d9480f">AIの指摘（判断の材料）</text>
-<g font-size="15" fill="#5c2c06"><text x="32" y="72">・3社が別々に、観点ごとに指摘する</text><text x="32" y="100">・重さの目安をつける</text><text x="32" y="128">・例：「易しすぎる」「選択肢の形で当たる」</text></g>
-<path d="M220 166 L220 192" stroke="#555" stroke-width="3"/><path d="M211 186 L220 200 L229 186z" fill="#555"/>
-<rect x="12" y="204" width="416" height="180" rx="12" fill="#ebfbee" stroke="#2f9e44" stroke-width="2.5"/>
-<text x="220" y="234" text-anchor="middle" font-size="18" font-weight="700" fill="#2b8a3e">講師の判断（決定）</text>
-<g font-size="15" fill="#173d1f"><text x="32" y="266">① 対象者は誰か</text><text x="32" y="292">② 学習目的は何か</text><text x="32" y="318">③ 到達目標はどこか</text><text x="32" y="352">→ 採用・修正・保留を決め、理由を記録</text></g>
-<rect x="12" y="400" width="416" height="56" rx="10" fill="#f8f9fa" stroke="#868e96"/>
-<text x="220" y="434" text-anchor="middle" font-size="16" font-weight="700" fill="#212529">指摘0件・多数決だけで「正しい」と決めない</text>
+<rect width="440" height="470" rx="18" fill="#131C20"/>
+<rect x="12" y="10" width="416" height="150" rx="12" fill="#192A2C" stroke="#479D89" stroke-width="2"/>
+<text x="220" y="40" text-anchor="middle" font-size="18" font-weight="700" fill="#9FE5CF">AIの指摘（判断の材料）</text>
+<g font-size="15" fill="#D4F8E9"><text x="32" y="72">・3社が別々に、観点ごとに指摘する</text><text x="32" y="100">・重さの目安をつける</text><text x="32" y="128">・例：「易しすぎる」「選択肢の形で当たる」</text></g>
+<path d="M220 166 L220 192" stroke="#479D89" stroke-width="3"/><path d="M211 186 L220 200 L229 186z" fill="#479D89"/>
+<rect x="12" y="204" width="416" height="180" rx="12" fill="#9FE5CF" stroke="#D4F8E9" stroke-width="2.5"/>
+<text x="220" y="234" text-anchor="middle" font-size="18" font-weight="700" fill="#08090B">講師の判断（決定）</text>
+<g font-size="15" fill="#131C20"><text x="32" y="266">① 対象者は誰か</text><text x="32" y="292">② 学習目的は何か</text><text x="32" y="318">③ 到達目標はどこか</text><text x="32" y="352">→ 採用・修正・保留を決め、理由を記録</text></g>
+<rect x="12" y="400" width="416" height="56" rx="10" fill="#192A2C" stroke="#395851"/>
+<text x="220" y="434" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">指摘0件・多数決だけで「正しい」と決めない</text>
 </svg>
