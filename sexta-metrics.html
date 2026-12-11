@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090f15">
+  <title>SEXTA Local 実稼働・開発実績｜SEXTA HUMAN GATE</title>
+  <meta name="description" content="SEXTA Localの実行記録から、6提供元の稼働、独立QA、人間による判断、外部レビュー従量費を集計した技術実証レポート。">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/sexta-metrics.css">
+</head>
+<body class="metrics">
+<a class="skip-link" href="#main">本文へ移動</a><header class="site-header"><div class="shell header-inner"><a class="brand" href="index.html" aria-label="QUATTRO トップ"><span>QUATTRO</span><small>TECHNOLOGY &amp; HUMAN GATE</small></a><nav class="desktop-nav" aria-label="メインナビゲーション"><a href="index.html">トップ</a>
+<a href="why.html">なぜ作ったか</a>
+<a href="how.html">仕組み</a>
+<a href="case-dss.html">実例：DSS教材</a>
+<a href="safety.html">安全とHuman Gate</a>
+<a href="history.html">開発の記録</a>
+<a href="roadmap.html">これから</a></nav><details class="mobile-menu"><summary>メニュー<span aria-hidden="true">＋</span></summary><nav aria-label="モバイルナビゲーション"><a href="index.html">トップ</a>
+<a href="why.html">なぜ作ったか</a>
+<a href="how.html">仕組み</a>
+<a href="case-dss.html">実例：DSS教材</a>
+<a href="safety.html">安全とHuman Gate</a>
+<a href="history.html">開発の記録</a>
+<a href="roadmap.html">これから</a></nav></details></div></header>
+<main id="main">
+  <div class="hero-band"><div class="shell dashboard-hero">
+    <div class="hero-copy">
+      <p class="kicker" lang="en">SEXTA LOCAL — ENGINEERING METRICS</p>
+      <h1>構想から、<span>実稼働へ。</span></h1>
+      <p class="lead">6つのAI提供元と独立QA、人間による最終判断。実際のソフトウェア開発で蓄積された技術実証の記録。</p>
+      <p class="as-of"><span>集計基準</span> <time datetime="2026-12-11T10:23:00+09:00">2026年12月11日 10:23 JST</time></p>
+    </div>
+    <figure class="topology" aria-label="実稼働を確認した6つのAI提供元">
+      <div class="network">
+        <div class="node-list"><span>Claude</span><span>Codex</span><span>Gemini</span></div>
+        <div class="brand-core"><img src="assets/sexta-human-gate.png" width="338" height="299" alt="SEXTA HUMAN GATE"></div>
+        <div class="node-list right"><span>MAI</span><span>Grok</span><span>Mistral</span></div>
+      </div>
+      <figcaption><span><i class="status-dot"></i>6提供元の実稼働を確認</span><time datetime="2026-12-10T06:46:00+09:00">2026.12.10 06:46 JST</time></figcaption>
+    </figure>
+  </div></div>
+  <div class="shell dashboard">
+  <section class="section" id="performance" aria-labelledby="performance-title">
+    <p class="kicker" lang="en">PERFORMANCE</p>
+    <h2 id="performance-title">SEXTAを利用したソフトウェア開発実績</h2>
+    <p class="intro">12月8日の記録開始からの累計です。開発実行16回のうち、6提供元の実稼働確認より前に15回、その後に1回を開始しました。</p>
+    <dl class="kpis">
+      <div class="kpi"><dt>自動テスト延べ実行件数</dt><dd><a href="#method"><strong>5,030</strong><small>件</small><span class="sr-only"> 自動テスト延べ実行件数の詳細</span><i aria-hidden="true">↘</i></a></dd><dd class="kpi-detail">Classroom DXの12回分を合算</dd></div>
+      <div class="kpi"><dt>累計開発実行</dt><dd><a href="#duration"><strong>16</strong><small>回</small><span class="sr-only"> 累計開発実行の詳細</span><i aria-hidden="true">↘</i></a></dd><dd class="kpi-detail">再実行と失敗を含む</dd></div>
+      <div class="kpi"><dt>AI連携提供元</dt><dd><a href="#orchestration"><strong>6</strong><small>社</small><span class="sr-only"> AI連携提供元の詳細</span><i aria-hidden="true">↘</i></a></dd><dd class="kpi-detail">実装1社・独立QA 1社・外部レビュー4社</dd></div>
+      <div class="kpi"><dt>開発プロジェクト</dt><dd><a href="#method"><strong>2</strong><small>件</small><span class="sr-only"> 開発プロジェクトの詳細</span><i aria-hidden="true">↘</i></a></dd><dd class="kpi-detail">Classroom DXと検証用案件</dd></div>
+      <div class="kpi"><dt>独立QA・外部レビュー</dt><dd><a href="#qa"><strong>24</strong><small>回</small><span class="sr-only"> 独立QA・外部レビューの詳細</span><i aria-hidden="true">↘</i></a></dd><dd class="kpi-detail">通常QAと外部レビューの判定枠</dd></div>
+      <div class="kpi"><dt>AI延べ稼働時間</dt><dd><a href="#orchestration"><strong>72.0</strong><small>分</small><span class="sr-only"> AI延べ稼働時間の詳細</span><i aria-hidden="true">↘</i></a></dd><dd class="kpi-detail">6提供元の工程時間の合計</dd></div>
+      <div class="kpi"><dt>外部レビュー従量費</dt><dd><a href="#cost"><strong>116</strong><small>円</small><span class="sr-only"> 外部レビュー従量費の詳細</span><i aria-hidden="true">↘</i></a></dd><dd class="kpi-detail">QUATTROの費用台帳による集計</dd></div>
+      <div class="kpi"><dt>Human Gate判断記録</dt><dd><a href="#gate"><strong>12</strong><small>件</small><span class="sr-only"> Human Gate判断記録の詳細</span><i aria-hidden="true">↘</i></a></dd><dd class="kpi-detail">採用・修正依頼の延べ件数</dd></div>
+      <div class="kpi"><dt>開発案件への反映</dt><dd><a href="#gate"><strong>2</strong><small>件</small><span class="sr-only"> 開発案件への反映の詳細</span><i aria-hidden="true">↘</i></a></dd><dd class="kpi-detail">採用候補をGitブランチへ反映</dd></div>
+    </dl>
+    <p class="note">同じ試験項目を再実行した分も5,030件に含みます。24回の内訳はCodexの通常QA 12回と外部4社×3ジョブです。別途実施したCodexの再QA 2回は集計外です。</p>
+  </section>
+  <div class="panel-grid">
+  <section class="section" id="orchestration" aria-labelledby="orchestration-title">
+    <p class="kicker" lang="en">AI ORCHESTRATION</p>
+    <h2 id="orchestration-title">6つのAI提供元による開発・検証</h2>
+    <p class="intro">提供元別の累計稼働時間</p>
+    <ul class="bars" aria-label="提供元別の稼働時間。各棒は共通の分単位">
+        <li><div class="bar-title"><span>Anthropic Claude <small>実装・修正</small></span><b>53.4<small>分</small></b></div><div class="track" aria-hidden="true"><i style="width:89.00%"></i></div></li>
+        <li><div class="bar-title"><span>OpenAI Codex <small>独立QA</small></span><b>11.9<small>分</small></b></div><div class="track" aria-hidden="true"><i style="width:19.83%"></i></div></li>
+        <li><div class="bar-title"><span>Google Gemini <small>外部レビュー</small></span><b>2.0<small>分</small></b></div><div class="track" aria-hidden="true"><i style="width:3.33%"></i></div></li>
+        <li><div class="bar-title"><span>Microsoft MAI <small>外部レビュー</small></span><b>3.5<small>分</small></b></div><div class="track" aria-hidden="true"><i style="width:5.83%"></i></div></li>
+        <li><div class="bar-title"><span>xAI Grok <small>外部レビュー</small></span><b>0.7<small>分</small></b></div><div class="track" aria-hidden="true"><i style="width:1.17%"></i></div></li>
+        <li><div class="bar-title"><span>Mistral AI <small>外部レビュー</small></span><b>0.5<small>分</small></b></div><div class="track" aria-hidden="true"><i style="width:0.83%"></i></div></li>
+    </ul>
+    <p class="note">実装・通常QA・外部呼び出しの開始から終了までを合算しました。自動試験は別に4.2分です。人の操作や判断待ちはどちらにも含めていません。</p>
+  </section>
+  <section class="section" id="qa" aria-labelledby="qa-title">
+    <p class="kicker" lang="en">QUALITY ASSURANCE</p>
+    <h2 id="qa-title">独立QAによる品質管理の実績</h2>
+    <p class="intro">同じ候補への複数の判定を、提供元ごとに数えます。実装を担当したClaudeには判定票がありません。</p>
+    <div class="qa-totals"><div><strong>8</strong><span><i class="mark s0"></i>PASS</span></div><div><strong>14</strong><span><i class="mark s1"></i>BLOCK</span></div><div><strong>2</strong><span><i class="mark s2"></i>無効</span></div></div>
+    <table class="qa-table"><caption class="sr-only">提供元別のレビュー結果（回）</caption>
+      <thead><tr><th scope="col">提供元</th><th scope="col">PASS</th><th scope="col">BLOCK</th><th scope="col">無効</th><th class="plot" scope="col">判定数</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Codex</th><td>4</td><td>8</td><td>0</td><td class="plot" aria-hidden="true"><div class="segments"><i class="s0" style="width:33.3333%"></i><i class="s1" style="width:66.6667%"></i></div></td></tr>
+          <tr><th scope="row">Gemini</th><td>2</td><td>1</td><td>0</td><td class="plot" aria-hidden="true"><div class="segments"><i class="s0" style="width:16.6667%"></i><i class="s1" style="width:8.3333%"></i></div></td></tr>
+          <tr><th scope="row">Microsoft MAI</th><td>0</td><td>3</td><td>0</td><td class="plot" aria-hidden="true"><div class="segments"><i class="s1" style="width:25.0000%"></i></div></td></tr>
+          <tr><th scope="row">Grok</th><td>1</td><td>1</td><td>1</td><td class="plot" aria-hidden="true"><div class="segments"><i class="s0" style="width:8.3333%"></i><i class="s1" style="width:8.3333%"></i><i class="s2" style="width:8.3333%"></i></div></td></tr>
+          <tr><th scope="row">Mistral</th><td>1</td><td>1</td><td>1</td><td class="plot" aria-hidden="true"><div class="segments"><i class="s0" style="width:8.3333%"></i><i class="s1" style="width:8.3333%"></i><i class="s2" style="width:8.3333%"></i></div></td></tr>
+      </tbody>
+    </table>
+    <p class="note"><b>延べ指摘はCodexが29件、外部4社が22件。</b> Codexの内訳はHigh 12件、Medium 5件、Low 12件です。同じ問題への指摘は重複し得ます。固有の不具合数と修正済み件数は集計していません。</p>
+    <p class="note">BLOCKは採用を止めるべきとした判定、無効は判定票として扱えなかった応答です。独立QAは問題の発見と人間の判断を支援します。</p>
+  </section></div>
+  <section class="section" id="gate" aria-labelledby="gate-title">
+    <p class="kicker" lang="en">HUMAN GATE</p>
+    <h2 id="gate-title">最終判断は、人間が行う。</h2>
+    <p class="intro">候補ごとに試験結果とレビューを確認し、人が採用または修正依頼を記録します。</p>
+    <ol class="gate-flow">
+      <li><span class="flow-role">候補とレビュー</span><h3>実装候補を固定</h3><p>Codexの独立QAと外部レビューを判断材料にする。</p></li>
+      <li><span class="flow-role">人間の判断</span><h3>採用 <b>2</b>件／修正依頼 <b>10</b>件</h3><p>判断記録は延べ12件。同じ候補への判断も含む。</p></li>
+      <li><span class="flow-role">案件への反映</span><h3>Gitブランチへ <b>2</b>件</h3><p>CodexのPASSと、同一候補についての人間の最新の採用判断が反映条件。</p></li>
+    </ol>
+    <p class="note">修正依頼は候補の見直しに戻します。外部レビュー全社のPASSは反映の必須条件に含まれません。反映2件の到達点は、開発案件のGitブランチです。</p>
+  </section>
+  <div class="panel-grid">
+  <section class="section" id="duration" aria-labelledby="duration-title">
+    <p class="kicker" lang="en">DEVELOPMENT PERFORMANCE</p>
+    <h2 id="duration-title">開発実行時間</h2>
+    <p class="intro">開発実行16回。各実行の作成時刻から、最後に記録された工程の終了時刻まで。</p>
+    <dl class="time-grid"><div><dt>平均</dt><dd>265<small>秒</small></dd></div><div><dt>中央値</dt><dd>約202<small>秒</small></dd></div><div><dt>最短</dt><dd>24<small>秒</small></dd></div><div><dt>最長</dt><dd>754<small>秒</small></dd></div></dl>
+    <h3 class="subhead">依頼開始から採用まで</h3>
+    <p class="adopt-times"><b>23.5</b>分 <span>／</span> <b>103.4</b>分</p>
+    <p class="note">採用に至った2件の経過時間です。最初の依頼実行から人の採用判断までを測り、修正・再実行・判断待ちを含めています。</p>
+  </section>
+  <section class="section" id="cost" aria-labelledby="cost-title">
+    <p class="kicker" lang="en">COST PERFORMANCE</p>
+    <h2 id="cost-title">AI利用費用の可視化</h2>
+    <p class="cost-total"><span>外部レビュー従量費</span><strong>116.00</strong><small>円</small></p>
+    <ul class="bars money" aria-label="従量費の内訳。棒の長さは116.00円に占める割合">
+        <li><div class="bar-title"><span>Google Gemini <small></small></span><b>88.62<small>円</small></b></div><div class="track" aria-hidden="true"><i style="width:76.40%"></i></div></li>
+        <li><div class="bar-title"><span>xAI Grok <small></small></span><b>23.71<small>円</small></b></div><div class="track" aria-hidden="true"><i style="width:20.44%"></i></div></li>
+        <li><div class="bar-title"><span>Mistral AI <small></small></span><b>3.67<small>円</small></b></div><div class="track" aria-hidden="true"><i style="width:3.16%"></i></div></li>
+    </ul>
+    <p class="note">提供元応答に基づく費用23.71円と、料金表による算出92.29円の合計です。QUATTROの記録上の換算レートは1ドル250円。金額は請求確定前の台帳値です。</p>
+    <p class="note">Claude・Codex・Microsoft MAIの定額契約費、人件費、設備費、その他の運用費を除きます。総開発原価や製品の販売価格は集計対象外です。</p>
+  </section></div>
+  <section class="section" id="history" aria-labelledby="history-title">
+    <p class="kicker" lang="en">ENGINEERING HISTORY</p>
+    <h2 id="history-title">SEXTA Local自体の開発実績</h2>
+    <p class="intro">ここからは基盤そのものの開発記録です。上の開発案件2件の数値とは別に集計しています。</p>
+    <div class="history-layout"><div>
+      <dl class="history-stats">
+        <div><dt>Gitコミット</dt><dd>15<small>件</small></dd></div>
+        <div><dt>Codexの明示判定</dt><dd>37<small>件</small></dd></div>
+        <div><dt>PASS</dt><dd>11<small>件</small></dd></div>
+        <div><dt>BLOCK</dt><dd>26<small>件</small></dd></div>
+      </dl>
+      <p class="note">仕様書に残るBLOCKへの対処記録は<b>16回分</b>です。QAは本体の確認対象についてPASSまたはBLOCKが明示された回答を1件と数え、範囲を限った判定も含めました。</p>
+    </div>
+    <ol class="timeline">
+      <li><time datetime="2026-12-08T12:13:00+09:00">12.08 <b>12:13</b></time><span>最初のコミット</span></li>
+      <li><time datetime="2026-12-08T20:53:00+09:00">12.08 <b>20:53</b></time><span>SEXTAの実行記録が始まる</span></li>
+      <li><time datetime="2026-12-10T06:46:00+09:00">12.10 <b>06:46</b></time><span>6提供元の実稼働を確認</span></li>
+      <li><time datetime="2026-12-11T10:23:00+09:00">12.11 <b>10:23</b></time><span>今回の集計基準日時</span></li>
+    </ol></div>
+    <p class="note">時刻は2026年・日本時間。最初のコミットから今回の実稼働確認までの暦上の経過時間は<b>約42時間33分</b>です。人やAIの実働工数は集計していません。</p>
+  </section>
+  <section class="section" id="method" aria-labelledby="method-title">
+    <p class="kicker" lang="en">METHODOLOGY</p>
+    <h2 id="method-title">集計方法と透明性</h2>
+    <dl class="methods">
+      <div><dt>期間と対象</dt><dd>実行記録は2026年12月8日20:53、本体開発は同日12:13から、12月11日10:23 JSTまで。12月10日06:46は、今回の節目とした候補の外部4社の最終応答時刻です。それ以前の外部レビューも累計に含みます。</dd></div>
+      <div><dt>実行・試験</dt><dd>実行IDを1回とし、再実行は新しい実行として数えました。最終状態は結果取得12回、失敗4回です。結果取得のうち1回は自動試験が不合格でした。試験件数はClassroom DXの12実行の出力に残る総件数を各1回合算し、不合格も含めました。</dd></div>
+      <div><dt>QA・稼働時間</dt><dd>通常のCodex判定12回と、外部3ジョブの4社分の結果を照合しました。無効2回もレビュー枠に含みます。AI時間は実装工程、通常QA工程、外部の各呼び出しを1回ずつ合算した延べ値です。別保存の再QA 2回は判定数・稼働時間のどちらにも加えていません。</dd></div>
+      <div><dt>費用</dt><dd>外部3ジョブの費用台帳から、無効応答で発生した分も含めて従量費を集計しました。結果ファイルに再掲された金額は加算していません。提供元が返した費用と、使用量に単価を掛けた金額を区別しました。</dd></div>
+      <div><dt>採用と反映</dt><dd>判断記録を候補・実行にひも付け、採用後のブランチ名とコミットの反映記録を照合しました。本番配置はこの指標の対象外です。</dd></div>
+      <div><dt>本体開発</dt><dd>Git履歴では対象ブランチ間で同じコミットを1件と数えました。本体QAは既存の会話記録、BLOCKへの対処は仕様書で確認しました。追記や別案件が混在するため、判定なしを含むQA総数は掲載を保留しています。</dd></div>
+    </dl>
+    <nav class="resources" aria-label="関連資料"><a href="sexta.html">SEXTA 公開技術資料 <span>→</span></a><a href="how.html">QUATTROの仕組み <span>→</span></a><a href="https://komugi-pc-school.tank.jp/sexta-for-education/">SEXTA HUMAN GATE 紹介 <span>↗</span></a></nav>
+  </section></div>
+</main>
+<footer class="metrics-footer"><div class="shell"><a href="index.html">QUATTRO</a><span>SEXTA Local 開発記録</span><a href="#main">ページの先頭へ ↑</a></div></footer>
+</body>
+</html>
